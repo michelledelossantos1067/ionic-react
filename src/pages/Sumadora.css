@@ -1,0 +1,75 @@
+.calculator-card {
+    margin: 20px auto;
+    max-width: 600px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.input-item {
+    --background: #f8f9fa;
+    --border-radius: 8px;
+    margin: 10px 0;
+}
+
+.operation-symbol {
+    text-align: center;
+    font-size: 48px;
+    font-weight: bold;
+    color: var(--ion-color-primary);
+    margin: 10px 0;
+}
+
+.result-container {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 12px;
+    padding: 30px;
+    margin-top: 30px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    animation: slideIn 0.3s ease-out;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.result-label {
+    font-size: 16px;
+    margin-bottom: 10px;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.result-value {
+    font-size: 56px;
+    font-weight: bold;
+    margin: 10px 0;
+    color: white;
+}
+
+.operation-detail {
+    font-size: 18px;
+    margin-top: 10px;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.info-card {
+    margin: 10px auto;
+    max-width: 600px;
+}
+
+@media (max-width: 768px) {
+    .result-value {
+        font-size: 42px;
+    }
+
+    .operation-symbol {
+        font-size: 36px;
+    }
+}

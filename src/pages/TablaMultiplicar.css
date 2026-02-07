@@ -1,0 +1,146 @@
+.tabla-card {
+    margin: 20px auto;
+    max-width: 600px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.input-item {
+    --background: #f8f9fa;
+    --border-radius: 8px;
+    margin: 20px 0;
+}
+
+.button-container {
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.results-card {
+    margin: 20px auto;
+    max-width: 600px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    animation: slideUp 0.4s ease-out;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.tabla-title {
+    color: var(--ion-color-primary);
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.tabla-list {
+    padding: 0;
+}
+
+.tabla-item {
+    --padding-start: 16px;
+    --padding-end: 16px;
+    --background: #f8f9fa;
+    margin: 6px 0;
+    border-radius: 8px;
+    transition: all 0.2s ease;
+}
+
+.tabla-item:hover {
+    --background: #e9ecef;
+    transform: translateX(5px);
+}
+
+.item-badge {
+    font-size: 16px;
+    font-weight: bold;
+    padding: 8px 12px;
+}
+
+.operation-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    font-size: 18px;
+}
+
+.operation {
+    font-weight: 500;
+    color: #333;
+    flex: 1;
+}
+
+.equals {
+    margin: 0 15px;
+    color: var(--ion-color-medium);
+    font-weight: bold;
+}
+
+.result {
+    font-weight: bold;
+    color: var(--ion-color-primary);
+    font-size: 20px;
+    min-width: 60px;
+    text-align: right;
+}
+
+.summary {
+    margin-top: 20px;
+    padding: 15px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 8px;
+}
+
+.summary p {
+    color: white;
+    margin: 0;
+}
+
+.summary strong {
+    font-size: 18px;
+}
+
+.info-card {
+    margin: 20px auto;
+    max-width: 600px;
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+}
+
+.info-card p {
+    color: white;
+    margin: 8px 0;
+}
+
+.info-card strong {
+    font-weight: bold;
+}
+
+@media (max-width: 768px) {
+    .button-container {
+        grid-template-columns: 1fr;
+    }
+
+    .operation-container {
+        font-size: 16px;
+    }
+
+    .result {
+        font-size: 18px;
+        min-width: 50px;
+    }
+
+    .item-badge {
+        font-size: 14px;
+        padding: 6px 10px;
+    }
+}

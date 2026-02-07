@@ -1,0 +1,151 @@
+.video-card {
+  margin: 20px auto;
+  max-width: 900px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.video-container {
+  position: relative;
+  padding-bottom: 56.25%; /* Aspect ratio 16:9 */
+  height: 0;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #000;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.video-iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 12px;
+}
+
+.requirements-card {
+  margin: 20px auto;
+  max-width: 900px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.requirements-card ion-card-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.title-icon {
+  font-size: 24px;
+  color: var(--ion-color-success);
+}
+
+.requirements-card ion-item {
+  --padding-start: 0;
+  margin: 8px 0;
+}
+
+.requirements-card h3 {
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 4px;
+}
+
+.requirements-card p {
+  color: #666;
+  font-size: 14px;
+}
+
+.content-card {
+  margin: 20px auto;
+  max-width: 900px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.section {
+  margin: 20px 0;
+  padding: 15px;
+  background: #f8f9fa;
+  border-radius: 8px;
+  border-left: 4px solid var(--ion-color-primary);
+}
+
+.section h3 {
+  color: var(--ion-color-primary);
+  font-size: 18px;
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+
+.section ul {
+  margin: 10px 0;
+  padding-left: 20px;
+  list-style-type: disc;
+}
+
+.section li {
+  margin: 8px 0;
+  color: #555;
+  line-height: 1.6;
+}
+
+.instructions-card {
+  margin: 20px auto;
+  max-width: 900px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.instructions-card ion-card-title {
+  color: white;
+}
+
+.instructions-list {
+  margin: 15px 0;
+  padding-left: 20px;
+  color: white;
+}
+
+.instructions-list li {
+  margin: 12px 0;
+  line-height: 1.8;
+}
+
+.instructions-list code {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-family: 'Courier New', monospace;
+  font-size: 14px;
+}
+
+.instructions-list strong {
+  color: #ffd700;
+  font-weight: bold;
+}
+
+@media (max-width: 768px) {
+  .video-container {
+    border-radius: 8px;
+  }
+  
+  .section h3 {
+    font-size: 16px;
+  }
+  
+  .section ul {
+    padding-left: 15px;
+  }
+  
+  .section li {
+    font-size: 14px;
+  }
+  
+  .instructions-list {
+    padding-left: 15px;
+  }
+  
+  .instructions-list li {
+    font-size: 14px;
+  }
+}
